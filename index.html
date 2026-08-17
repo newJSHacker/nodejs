@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Web Offline</title>
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="topbar">
+      <div class="brand">NODE<span>/STUDIO</span></div>
+      <nav class="nav-links">
+        <a href="/api/health">API</a>
+        <a href="pages/three.html">Demos</a>
+      </nav>
+    </header>
+    <section class="hero">
+      <div class="kicker">Offline creative kit</div>
+      <h1>Make strange, luminous things without a network.</h1>
+      <p class="lede">
+        A local Node.js studio with 3D, generative drawing, motion, audio, particles,
+        physics, and a small Express + Socket.IO backend. Packages live in
+        <code>node_modules</code> so the whole stack runs offline.
+      </p>
+      <p class="status" id="health">Checking local API…</p>
+    </section>
+    <section class="grid" id="cards"></section>
+    <script type="module" src="/src/hub.js"></script>
+  </body>
+</html>

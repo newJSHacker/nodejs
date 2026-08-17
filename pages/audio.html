@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signal Desk</title>
+  </head>
+  <body>
+    <div class="grain"></div>
+    <div class="stage">
+      <div class="hero" style="padding-top: 16vh">
+        <div class="kicker">Tone.js</div>
+        <h1>Signal Desk</h1>
+        <p class="lede">A tiny local synth. Click start, then tap the pads. Nothing leaves this machine.</p>
+        <div class="controls" id="pads"></div>
+        <div class="controls">
+          <button id="start">Start audio</button>
+          <button class="ghost" id="drone">Toggle drone</button>
+        </div>
+        <p class="hint" id="status">Audio context is suspended until you press start.</p>
+      </div>
+    </div>
+    <script type="module" src="/src/demos/audio.js"></script>
+  </body>
+</html>
